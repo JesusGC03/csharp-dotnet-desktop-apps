@@ -1,4 +1,4 @@
-# C# .NET Windows Forms Desktop Applications & Concurrency
+# C# .NET Desktop, Web Forms & WCF Applications
 
 <div align="center">
 
@@ -9,7 +9,7 @@
 
 </div>
 
-Desktop software suite developed with **C#** and **.NET Windows Forms**, covering event-driven architecture, custom 2D graphics rendering with **GDI+**, asynchronous multithreading, and input validation.
+Software suite developed with **C#** and **.NET Framework** (Windows Forms, ASP.NET Web Forms, and WCF SOAP Services), covering event-driven architecture, custom 2D graphics rendering with **GDI+**, asynchronous multithreading, ADO.NET N-tier persistence, and web service integration.
 
 Developed as part of the **Visual Programming (Programación Visual)** curriculum at **Escuela Politécnica Superior (Universidad de Alcalá)**.
 
@@ -20,6 +20,7 @@ Developed as part of the **Visual Programming (Programación Visual)** curriculu
 * **Event-Driven Architecture:** UI lifecycle management, custom event publishers/subscribers, and form communication across modal/modeless dialogs.
 * **Custom GDI+ 2D Vector Graphics:** Math-driven rendering (`Graphics`, `Pen`, `Brush`, trigonometric projection) for responsive analog clock faces and real-time hand animation.
 * **N-Tier Database Architecture & ADO.NET:** Decoupled 3-tier enterprise pattern (DAL, BLL, UI) executing SQL Server stored procedures and custom data-bound UserControls.
+* **WCF SOAP Web Services & ASP.NET Web Forms:** Service-oriented photo gallery architecture (`IService1`/`Service1.svc`), parameterized SQL persistence, session state management, and Web Forms client consumption.
 * **Thread-Safe UI Synchronization:** Concurrency handling with `Thread` and `BackgroundWorker`, avoiding cross-thread race conditions via `Control.Invoke` and `BeginInvoke`.
 * **State Management & Persistence:** Dynamic timezone data structures, list serialization, and multi-form state propagation.
 * **Input Validation & Security:** Form-level validation using regular expressions, masked password inputs, and `ErrorProvider` feedback.
@@ -37,7 +38,8 @@ csharp-dotnet-desktop-apps/
 │   ├── P4_Reloj/                # World clock with dynamic timezone calculation and persistence
 │   ├── P5_VisorImagenes/        # Image processing viewer with zooming, filtering, and scaling
 │   ├── P6_Hilos/                # Multithreaded processing engine with thread-safe UI updates
-│   └── P7_BaseDatos_N-Capas/    # N-Tier architecture (DAL, BLL, BO, UI) with ADO.NET & SQL Server
+│   ├── P7_BaseDatos_N-Capas/    # N-Tier architecture (DAL, BLL, BO, UI) with ADO.NET & SQL Server
+│   └── P8_WebServices_WCF_ASPNET/ # WCF SOAP Web Service + ASP.NET Web Forms photo album client
 └── 02-ejercicios-tematicos/
     ├── Ejercicio2-Tema1-PEI1/   # Secure authentication dialog with password masking
     ├── Ejercicio3_Tema1_Parte1/ # Parent-child form ownership and lifecycle delegation
@@ -45,7 +47,9 @@ csharp-dotnet-desktop-apps/
     ├── Ejercicio7-Tema3/        # Form validation using Regex and ErrorProvider controls
     ├── Ejercicio10_Tema5_Imagenes/ # Image manipulation with GDI+ and PictureBox controls
     ├── Ejercicio11_Tema6_Hilos/    # Concurrent background workers with progress reporting
-    └── Ejercicio12_Tema7_BBDD/     # ADO.NET SQL database management and DAL/BO persistence
+    ├── Ejercicio12_Tema7_BBDD/     # ADO.NET SQL database management and DAL/BO persistence
+    ├── Ejercicio13_Tema8_Tutorias/ # HTML form interface for academic tutoring requests
+    └── Ejercicio14_Tema8_ComunicPags/ # ASP.NET cross-page communication via Session state
 ```
 
 ---
@@ -77,6 +81,11 @@ csharp-dotnet-desktop-apps/
 ### 6. Relational Database Management & CRUD Persistence (`Ejercicio12_Tema7_BBDD`)
 * **SQL DDL/DML Schema Definition:** Bundles relational schema definition and seeding scripts (`bd_telefonos.sql`).
 * **Direct ADO.NET Data Access:** Implements parameterized queries, connection lifecycle management, and strongly-typed domain collections (`ColeccionTfnos`) using `CTelefonoDAL` and `CTelefonoBO`.
+
+### 7. WCF SOAP Web Services & ASP.NET Web Forms (`P8_WebServices_WCF_ASPNET`, `Ejercicio13`, `Ejercicio14`)
+* **WCF Service Contract (`ServicioWeb`):** Exposes `AñadirFoto` and `BorrarFoto` operations via `Service1.svc` backed by parameterized `SqlCommand` queries against SQL Server/LocalDB.
+* **ASP.NET Web Forms Client (`Sitio Web`):** Multi-page gallery with file upload (`añadir.aspx`), deletion (`borrar.aspx`), and SOAP proxy consumption (`AlbumFotos.Service1Client`).
+* **Web State & Forms (`Ejercicio13` & `Ejercicio14`):** HTML form structuring (`Tutorias.html`) and ASP.NET server-side session state propagation across pages (`Session["NombreUsuario"]`, `Server.HtmlEncode`).
 
 ---
 

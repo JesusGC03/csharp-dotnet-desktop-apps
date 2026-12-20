@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37930.15
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sitio Web", "Sitio Web.csproj", "{46624B1D-5DE8-4B6F-B81B-0A5AD976813E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{29F93397-AD5F-4516-9FFC-6AF6A5D7C5A1} = {29F93397-AD5F-4516-9FFC-6AF6A5D7C5A1}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServicioWeb", "..\ServicioWeb\ServicioWeb.csproj", "{29F93397-AD5F-4516-9FFC-6AF6A5D7C5A1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{46624B1D-5DE8-4B6F-B81B-0A5AD976813E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46624B1D-5DE8-4B6F-B81B-0A5AD976813E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46624B1D-5DE8-4B6F-B81B-0A5AD976813E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46624B1D-5DE8-4B6F-B81B-0A5AD976813E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29F93397-AD5F-4516-9FFC-6AF6A5D7C5A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29F93397-AD5F-4516-9FFC-6AF6A5D7C5A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29F93397-AD5F-4516-9FFC-6AF6A5D7C5A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29F93397-AD5F-4516-9FFC-6AF6A5D7C5A1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4459E6D7-355A-402F-BE76-AEB07BF9A668}
+	EndGlobalSection
+EndGlobal
